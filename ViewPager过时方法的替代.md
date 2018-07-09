@@ -21,4 +21,21 @@ setOnPageChangeListener 过时了怎么办？
 </code></pre>
    
 
- <pre><code>mViewPager.addOnPageChangeListener(new MyOnPageChangeListener());</code></pre>
+ <pre><code>mViewPager.addOnPageChangeListener(new ViewPager.OnPageChangeListener() {
+            @Override
+            public void onPageScrolled(int position, float positionOffset
+                    , int positionOffsetPixels) {
+
+            }
+
+            @Override
+            public void onPageSelected(int position) {
+                //选中页面后的回调
+               
+            }
+
+            @Override
+            public void onPageScrollStateChanged(int state) {
+
+            }
+        });</code></pre>
