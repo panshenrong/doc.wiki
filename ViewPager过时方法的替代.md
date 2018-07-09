@@ -1,5 +1,5 @@
-setOnPageChangeListener 过时了怎么办？
-**把 setOnPageChangeListener改为 addOnPageChangeListener即可  **
+setOnPageChangeListener 过时了怎么办？   
+**把 setOnPageChangeListener改为 addOnPageChangeListener即可**
 
 过时方法更改技巧：查看源码，看源码的提示信息
 
